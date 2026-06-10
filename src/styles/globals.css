@@ -1,0 +1,392 @@
+:root {
+
+  /* ===== PRIMARY COLORS ===== */
+
+  --primary-green: #2f6b45;
+  --primary-green-light: #4f8a65;
+  --primary-green-dark: #1d4d33;
+
+  --sage-green: #9caf88;
+  --mint-green: #dce8d5;
+
+  --gold-soft: #c6a86a;
+  --gold-light: #e6d3a3;
+
+  /* ===== BACKGROUNDS ===== */
+
+  --bg-cream: #f8f6f0;
+  --bg-soft: #eef3ea;
+  --bg-light: #fdfcf8;
+
+  /* ===== TEXT COLORS ===== */
+
+  --text-dark: #1f2a24;
+  --text-medium: #4e5b52;
+  --text-light: #6b7280;
+
+  /* ===== BORDERS ===== */
+
+  --border-soft: #dfe7db;
+  --border-light: #edf2ea;
+
+  /* ===== SHADOWS ===== */
+
+  --shadow-sm:
+    0 2px 4px rgba(0, 0, 0, 0.04);
+
+  --shadow-md:
+    0 8px 20px rgba(0, 0, 0, 0.06);
+
+  --shadow-lg:
+    0 18px 40px rgba(0, 0, 0, 0.08);
+
+  --shadow-premium:
+    0 20px 60px rgba(46, 93, 62, 0.12);
+
+  /* ===== BORDER RADIUS ===== */
+
+  --radius-sm: 10px;
+  --radius-md: 18px;
+  --radius-lg: 28px;
+
+  /* ===== TRANSITIONS ===== */
+
+  --transition:
+    all 0.35s ease;
+}
+
+
+/* =========================================================
+   RESET
+========================================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+/* =========================================================
+   BODY
+========================================================= */
+
+body {
+
+  background:
+    linear-gradient(180deg,
+      #fdfcf8 0%,
+      #f5f8f2 50%,
+      #eef3ea 100%);
+
+  color: var(--text-dark);
+
+  font-family: 'Inter', sans-serif;
+
+  overflow-x: hidden;
+
+  scroll-behavior: smooth;
+
+  margin: 0, auto;
+}
+
+
+/* =========================================================
+   CONTAINER
+========================================================= */
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+
+/* =========================================================
+   SECTION SPACING
+========================================================= */
+
+.section-padding {
+  padding: 6rem 0;
+}
+
+
+/* =========================================================
+   HEADINGS
+========================================================= */
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  color: var(--primary-green-dark);
+  line-height: 1.15;
+  font-weight: 700;
+}
+
+
+/* =========================================================
+   PARAGRAPH
+========================================================= */
+
+p {
+  color: var(--text-medium);
+  line-height: 1.8;
+}
+
+
+/* =========================================================
+   LINKS
+========================================================= */
+
+a {
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+
+/* =========================================================
+   BUTTONS
+========================================================= */
+
+button {
+  border: none;
+  outline: none;
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+
+/* =========================================================
+   PREMIUM BUTTON
+========================================================= */
+
+.premium-btn {
+
+  background:
+    linear-gradient(135deg,
+      var(--primary-green),
+      var(--primary-green-light));
+
+  color: white;
+
+  border-radius: var(--radius-md);
+
+  box-shadow: var(--shadow-md);
+
+  transition: var(--transition);
+}
+
+.premium-btn:hover {
+
+  transform: translateY(-3px);
+
+  box-shadow: var(--shadow-lg);
+}
+
+
+/* =========================================================
+   OUTLINE BUTTON
+========================================================= */
+
+.outline-btn {
+
+  border: 2px solid var(--primary-green);
+
+  color: var(--primary-green);
+
+  background: rgba(255, 255, 255, 0.5);
+
+  backdrop-filter: blur(8px);
+
+  border-radius: var(--radius-md);
+
+  transition: var(--transition);
+}
+
+.outline-btn:hover {
+
+  background: var(--primary-green);
+
+  color: white;
+}
+
+
+/* =========================================================
+   PREMIUM CARD
+========================================================= */
+
+.premium-card {
+
+  background: rgba(255, 255, 255, 0.75);
+
+  backdrop-filter: blur(12px);
+
+  border: 1px solid var(--border-soft);
+
+  border-radius: var(--radius-lg);
+
+  box-shadow: var(--shadow-md);
+
+  transition: var(--transition);
+}
+
+.premium-card:hover {
+
+  transform: translateY(-6px);
+
+  box-shadow: var(--shadow-premium);
+}
+
+
+/* =========================================================
+   GLASS EFFECT
+========================================================= */
+
+.glass {
+
+  background: rgba(255, 255, 255, 0.5);
+
+  backdrop-filter: blur(14px);
+
+  border: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+
+/* =========================================================
+   HEADING GRADIENT
+========================================================= */
+
+.heading-gradient {
+
+  background:
+    linear-gradient(135deg,
+      var(--primary-green-dark),
+      var(--primary-green-light));
+
+  -webkit-background-clip: text;
+
+  -webkit-text-fill-color: transparent;
+}
+
+
+/* =========================================================
+   SOFT SECTION BACKGROUND
+========================================================= */
+
+.soft-section {
+
+  background:
+    linear-gradient(to bottom,
+      var(--bg-light),
+      var(--bg-soft));
+}
+
+
+/* =========================================================
+   INPUTS
+========================================================= */
+
+input,
+textarea {
+
+  width: 100%;
+
+  border: 1px solid var(--border-soft);
+
+  border-radius: var(--radius-md);
+
+  padding: 14px 18px;
+
+  background: rgba(255, 255, 255, 0.7);
+
+  backdrop-filter: blur(10px);
+
+  transition: var(--transition);
+}
+
+input:focus,
+textarea:focus {
+
+  border-color: var(--primary-green);
+
+  box-shadow:
+    0 0 0 4px rgba(47, 107, 69, 0.12);
+
+  outline: none;
+}
+
+
+/* =========================================================
+   IMAGE STYLING
+========================================================= */
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+
+/* =========================================================
+   SCROLLBAR
+========================================================= */
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-soft);
+}
+
+::-webkit-scrollbar-thumb {
+
+  background:
+    linear-gradient(var(--primary-green),
+      var(--primary-green-light));
+
+  border-radius: 50px;
+}
+
+
+/* =========================================================
+   RESPONSIVE
+========================================================= */
+
+@media (max-width: 992px) {
+
+  .section-padding {
+    padding: 5rem 0;
+  }
+}
+
+
+@media (max-width: 768px) {
+
+  .container {
+    padding: 0 1rem;
+  }
+
+  .section-padding {
+    padding: 4rem 0;
+  }
+
+  h1 {
+    line-height: 1.05;
+  }
+
+  p {
+    line-height: 1.7;
+  }
+}
+
+
+@media (max-width: 480px) {
+
+  .section-padding {
+    padding: 3rem 0;
+  }
+}
